@@ -1,0 +1,7 @@
+2026-10-06 12:18:57,150 | INFO | scheduling ran: FCFS
+2026-10-06 12:18:57,168 | INFO | live bash+schedule ran on 8 processes
+2026-10-06 12:18:58,285 | INFO | full comparison ran; charts saved
+2026-10-06 13:10:46,460 | INFO | scheduling ran: FCFS
+2026-10-06 13:10:49,492 | INFO | concurrency demos ran: processes + threads + IPC
+2026-10-06 13:10:50,394 | INFO | full comparison ran; charts saved
+2026-11-30 23:08:59,584 | INFO | full comparison ran; charts saved
